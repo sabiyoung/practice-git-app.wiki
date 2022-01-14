@@ -1,2 +1,2 @@
-* Client https://github.com/sabiyoung/practice-git-app
+* Client 
 * Server
